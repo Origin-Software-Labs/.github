@@ -1,4 +1,5 @@
 <div align="center">
+   <img src="../Screenshot 2027-01-01 181838.png" alt="Origin Software Labs Logo" width="140" />
   <h1>Origin Software Labs</h1>
   <p>Building clean, reliable software from first principles—turning real-world ideas into products that last.</p>
 </div>
